@@ -131,7 +131,14 @@ typedef void (*Dart_NativeMessageHandler_DL)(Dart_Port_DL dest_port_id,
   F(Dart_ListGetAt, Dart_Handle, (Dart_Handle list, intptr_t index))            \
   F(Dart_IsMap, bool, (Dart_Handle object))                                   \
   F(Dart_MapKeys, Dart_Handle, (Dart_Handle map))                              \
-  F(Dart_MapGetAt, Dart_Handle, (Dart_Handle map, Dart_Handle key))
+  F(Dart_MapGetAt, Dart_Handle, (Dart_Handle map, Dart_Handle key))             \
+  F(Dart_NewBoolean, Dart_Handle, (bool value))                                \
+  F(Dart_NewInteger, Dart_Handle, (int64_t value))                             \
+  F(Dart_NewDouble, Dart_Handle, (double value))                               \
+  F(Dart_NewStringFromUTF8, Dart_Handle, (const uint8_t* bytes, intptr_t length)) \
+  F(Dart_NewList, Dart_Handle, (intptr_t length))                              \
+  F(Dart_ListSetAt, Dart_Handle,                                               \
+    (Dart_Handle list, intptr_t index, Dart_Handle value))
 
 // dart_api.h symbols that have been deprecated but are retained here
 // until we can make a breaking change bumping the major version number
